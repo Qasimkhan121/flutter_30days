@@ -9,9 +9,13 @@ class HomePage extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      appBar: AppBar(title: Text("chatalog app")),
-
+      appBar: AppBar(
+        title: Center(child: Text("Home Page")),
+        titleTextStyle: TextStyle(color: Colors.white, fontSize: 20),
+        backgroundColor: Colors.blue,
+      ),
       body: Center(child: Text("Hello World $name $a ")),
+      drawer: Drawer(),
     );
   }
 }
